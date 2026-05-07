@@ -25,6 +25,7 @@ These are byte-identical across all skills and should not be edited unless you'r
 - `.gitignore`
 - `.github/workflows/release.yml`
 - `LICENSE`
+- `CLAUDE.md` — instructions for Claude Code when editing the skill (not when invoking it)
 
 ## Cutting a release
 
